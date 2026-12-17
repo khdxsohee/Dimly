@@ -30,7 +30,7 @@ Built with **Go** and **Wails**.
 
 1. Visit the [Releases](https://github.com/khdxsohee/Dimly/releases) page.
 2. Download the latest `Dimly.exe`.
-3. Run it-no installation needed.
+3. Run it-no installation needed. 
 
 > **Tip:** Make sure DDC/CI is enabled in your monitor’s on-screen display (OSD) settings.
 
